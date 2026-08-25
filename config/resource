@@ -1,0 +1,12 @@
+{
+  "data-share": {
+    "shares": [
+      {
+        "name": "postgres-15"
+      },
+      {
+        "name": "postgres-15/data"
+      }
+    ]
+  }
+}
